@@ -1,0 +1,18 @@
+{
+    "name": "Lunaculture.Editor",
+    "rootNamespace": "Lunaculture.Editor",
+    "references": [
+        "GUID:c01e845abe2f3ad49985784c0d85c708"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
